@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;700&display=swap" rel="stylesheet">
+  <title>FNAF 2</title>
+</head>
+<body>
+  <main>
+    <div class="passo ativo" id="passo-0">
+      <p>Você começa sua primeira noite como segurança na fazbear entertainment. Derrepente seu telefone toca.</p>
+      <button class="btn-proximo" data-proximo="1">Atender Fone Guy</button>
+      <button class="btn-proximo errado" data-proximo="errado">Ignorar Fone Guy</button>
+    </div>
+
+    <div class="passo" id="passo-1">
+      <p>As luzes piscam e o lugar parece vazio… </p>
+      <button class="btn-proximo" data-proximo="2">Verificar Pirate Cove</button>
+      <button class="btn-proximo errado" data-proximo="errado">Não fazer nada</button>
+    </div>
+
+    <div class="passo" id="passo-2">
+      <p>foxy não esta em seu ambiente! Vc escuta passos pelo corredor a direita</p>
+      <button class="btn-proximo" data-proximo="3">Trancar porta direita</button>
+      <button class="btn-proximo errado" data-proximo="errado">Colocar máscara</button>
+      <button class="btn-proximo errado" data-proximo="errado">Trancar porta esquerda</button>
+    </div>
+
+    <div class="passo" id="passo-3">
+      <p>Você escuta uma batida na porta, ao ligar as luzes vc vê uma sombra na janela.</p>
+      <button class="btn-proximo" data-proximo="4">Esperar a sombra sair</button>
+      <button class="btn-proximo errado" data-proximo="errado">Abrir a porta</button>
+    </div>
+
+    <div class="passo" id="passo-4">
+      <p>seis horas chegam. Parabéns! Você sobreviveu à primeira noite.</p>
+    </div>
+  </main>
+
+  <div id="jumpscare" class="jumpscare">
+    <video id="videoJumpscare" width="80%" autoplay muted>
+        <link rel="stylesheet" href="https://youtu.be/v5USQYOLQXM?si=FZ-t1FgHdwfZrcq2&t=43">
+    </video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
